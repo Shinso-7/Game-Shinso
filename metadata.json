@@ -1,0 +1,6 @@
+{
+  "name": "Apocalypse",
+  "description": "2D physics destruction sandbox with structural collapse, elemental magic, futuristic weapons, and time manipulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
